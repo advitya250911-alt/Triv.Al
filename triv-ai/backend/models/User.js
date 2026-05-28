@@ -9,8 +9,8 @@ const userSchema = new mongoose.Schema({
   board: String,
   state: String,
   country: String,
-  school: String,
-  score: { type: Number, default: 0 }
+  totalScore: { type: Number, default: 0 },
+  fastestTime: { type: Number, default: 999999 }
 });
 
 module.exports = mongoose.model("User", userSchema);
